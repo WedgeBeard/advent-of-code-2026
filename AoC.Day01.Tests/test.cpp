@@ -2,5 +2,5 @@
 #include "../AoC.Day01/Challenge.h"
 TEST(Day01, TestFilenameCall) {
 	Challenge challenge;
-	EXPECT_EQ(challenge.SolvePart1("ExampleTestFile.txt"), "SolvePart1 filename: ExampleTestFile.txt");
+	ASSERT_GT(challenge.SolvePart1("../AoC.Day01/data.txt"), 112105312);
 }

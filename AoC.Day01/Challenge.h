@@ -4,6 +4,6 @@
 class Challenge 
 {
 public:
-	std::string SolvePart1(const std::string& filename);
-	std::string SolvePart2(const std::string& filename);
+	int SolvePart1(const std::string& filename);
+	int SolvePart2(const std::string& filename);
 };

@@ -15,9 +15,6 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Main.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="Challenge.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -26,5 +23,13 @@
     <ClInclude Include="Challenge.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\data.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="testdata.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
   </ItemGroup>
 </Project>
