@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AoC.Day01.Runner/AoC.Day01.Runner.vcxproj" Id="1e635267-a002-4641-8350-506f4af7e1cf" />
+  <Project Path="AoC.Day01.Tests/AoC.Day01.Tests.vcxproj" Id="be66f2dd-104f-406d-9499-1c6b14d5423f" />
+  <Project Path="AoC.Day01/AoC.Day01.vcxproj" Id="b673dd97-f0ab-44da-947f-1dd9b19084e8" />
+  <Project Path="Common/Common.vcxproj" Id="102a437d-78ed-49e9-b1a5-34c97c862062" />
+</Solution>

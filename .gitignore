@@ -1,0 +1,44 @@
+# Visual Studio
+.vs/
+
+# Build output
+Debug/
+Release/
+x64/
+x86/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+out/
+
+# IntelliSense
+ipch/
+
+# User settings
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Test results
+TestResults/
+
+# Logs
+*.log
+
+# NuGet packages
+packages/
+
+# Generated files
+*.obj
+*.pch
+*.ilk
+*.pdb
+*.idb
+*.tlog
+*.lastbuildstate
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
