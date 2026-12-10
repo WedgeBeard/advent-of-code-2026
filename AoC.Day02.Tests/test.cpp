@@ -64,3 +64,29 @@ TEST(Day02, SolveForProgramVVVVVVis35) {
 	string program{ "vvvvvv" };
 	EXPECT_EQ(challenge.GetTotalDistanceTravelled(program), 35);
 }
+
+TEST(Day02, RearrangeRYBRYB) {
+	Challenge challenge;
+	string program{ "rybryb" };
+	EXPECT_EQ(challenge.RearrangeProgram(program), "rrbbyy");
+}
+
+TEST(Day02, RearrangeGROOVYYOYO) { //roygbv - rvbgyo
+	Challenge challenge;
+	string program{ "groovyyoyo" };
+	EXPECT_EQ(challenge.RearrangeProgram(program), "rvgyyyoooo");
+}
+
+TEST(Day02, RearrangeROYGBVROYGBVROYGBV) {
+	Challenge challenge;
+	string program{ "roygbvroygbvroygbv" };
+	EXPECT_EQ(challenge.RearrangeProgram(program), "rrrvvvbbbgggyyyooo");
+}
+
+TEST(Day02, RearrangeROYGBVROYGBVROYGBVandGetDistance) {
+	Challenge challenge;
+	string program{ "roygbvroygbvroygbv" };
+	string arrangedProgram{ challenge.RearrangeProgram(program) };
+
+	EXPECT_EQ(challenge.GetTotalDistanceTravelled(arrangedProgram), 103);
+}
