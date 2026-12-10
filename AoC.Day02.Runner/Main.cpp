@@ -11,6 +11,6 @@
 int main() {
 	Challenge challenge;
 
-	std::cout << "Day 00 Part 1: " << challenge.SolvePart1("testdata.txt") << '\n';
-	std::cout << "Day 00 Part 2: " << challenge.SolvePart2("data.txt") << '\n';
+	std::cout << "Day 00 Part 1: " << challenge.SolvePart1("data.txt") << '\n';
+	std::cout << "Day 00 Part 2: " << challenge.SolvePart2("testdata.txt") << '\n';
 }
