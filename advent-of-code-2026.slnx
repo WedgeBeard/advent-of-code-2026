@@ -12,5 +12,8 @@
   <Project Path="AoC.Day02.Runner/AoC.Day02.Runner.vcxproj" Id="0985fc5e-6157-44d7-be98-fec3c9de74f8" />
   <Project Path="AoC.Day02.Tests/AoC.Day02.Tests.vcxproj" Id="c2a85a98-8291-4ccf-a18a-e08c85992bea" />
   <Project Path="AoC.Day02/AoC.Day02.vcxproj" Id="e79d4815-f56e-4db9-8bed-da9f38c76442" />
+  <Project Path="AoC.Day03.Runner/AoC.Day03.Runner.vcxproj" Id="2869ff73-eb88-4dd6-8e82-3e90fe872ac9" />
+  <Project Path="AoC.Day03.Tests/AoC.Day03.Tests.vcxproj" Id="bdbb94ab-e795-42aa-a6e1-fe29d52088bd" />
+  <Project Path="AoC.Day03/AoC.Day03.vcxproj" Id="a6183c32-7eb9-4d92-92fc-a0ddf6d959d7" />
   <Project Path="Common/Common.vcxproj" Id="102a437d-78ed-49e9-b1a5-34c97c862062" />
 </Solution>
